@@ -44,7 +44,7 @@ subsequently saves.
 
 The 15 offline tests exercise synthetic metadata and plugin action
 registration. An additional local regression comparison against the original
-0.2.1 plugin matched both callbacks in 480 synthetic cases. This release has not yet been tested inside the Picard GUI.
+0.2.1 plugin matched both callbacks in 480 synthetic cases. The repository owner subsequently confirmed successful local installation and functional testing in the Picard 3.0.6 GUI on macOS.
 The local Picard 3.0.6 bundled API was checked for the Cluster, BaseAction,
 register_cluster_action, and File.update interfaces required by the port.
 
@@ -56,3 +56,8 @@ Original source:
 https://github.com/metabrainz/picard-plugins/tree/2.0/plugins/fix_tracknums
 
 This is an independent port; it is not an official MusicBrainz release.
+
+## AI assistance
+
+The Picard 3 adaptation and automated tests were prepared with assistance from ChatGPT. The original plugin's author and GPL license are retained. The repository owner personally tested the local plugin in Picard 3.0.6. The port has not been reviewed or endorsed by the MusicBrainz Picard maintainers.
+
