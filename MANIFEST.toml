@@ -1,0 +1,14 @@
+uuid = "89ea4c88-94e5-40ab-96f2-3b39c43ad0cd"
+name = "Fix Track Numbers"
+version = "1.1.0"
+description = "Renumber cluster tracks by numeric title pattern or sequence, without saving files."
+api = ["3.0"]
+authors = ["Jonathan Bradley Whited", "Webbify (Picard 3 port)"]
+license = "GPL-3.0-or-later"
+license_url = "https://www.gnu.org/licenses/gpl-3.0.html"
+categories = ["metadata", "ui"]
+long_description = """
+Right-click a cluster and choose Plugins > Fix track numbers using titles or Fix track numbers using sequence.
+Titles mode compares two numbers separated by a dash, ignoring other characters, with unique titles required. Sequence mode uses the existing cluster file-list order, restarting at 1 for each cluster.
+Only tracknumber is changed on file metadata; review the proposed changes before manually saving.
+"""
